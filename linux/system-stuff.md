@@ -53,4 +53,16 @@
     `systemctl --user (re)start notify-battery.service`  
 
 - loging/debugging  
-    `journalctl --user-unit=notify-battery.service`
+    `journalctl --user-unit=notify-battery.service` 
+
+### USB DRIVES AND MOUNTING
+
+- show mount points 
+    `sudo cat /etc/fstab` 
+
+- show currently connected drives 
+    `lsblk -fl`
+
+- list usb devices 
+    `lsusb` 
+

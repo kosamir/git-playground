@@ -1,7 +1,26 @@
+# SYSTEMCTL - STUFF
 
-Thanks — that changes things.
+- list all USER service  
+`systemctl list-unit-files --user --type=service`   
 
-Since your service uses a **GUI**, it must start **after the graphical environment is ready**, and possibly even **under a specific user’s graphical session** (like GNOME, KDE, etc). GUI services are trickier because systemd's default targets like `multi-user.target` are for non-graphical environments.
+- list all USER timers  
+`systemctl list-unit-files --user --type=timer`  
+
+- list all USER servcie/mount/socket/timer  
+`systemctl list-unit-files --user --type=service|timer|mount|socket`  
+
+- list all SYSTEM service/mount/socket/timer  
+`systemctl list-unit-files  --type=service|timer|mount|socket`  
+
+## FZF shortcut  
+
+- list system wide services/timers/socket/mounts  
+
+`systemctll [tab] [tab]`   
+
+- list USER defined services/timers/socket/mounts  
+
+`systemctl [tab] [tab]`   
 
 ---
 
